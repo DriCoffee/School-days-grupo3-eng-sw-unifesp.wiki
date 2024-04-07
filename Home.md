@@ -21,7 +21,4 @@ TO DO - colocar os elementos relacionados a práticas de engenharia de software.
 
 # Membros do Grupo 3
 
-Rafael Acioli
-Daniel Armbrust
-Adriano Souza Brandão
-Marianne Aguiar 
+Marianne Aguiar, Rafael Acioli,Daniel Armbrust,Adriano S Brandão
