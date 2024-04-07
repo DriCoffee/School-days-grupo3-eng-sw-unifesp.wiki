@@ -18,3 +18,10 @@ Relacionamento Institucional: Uma comunicação eficaz fortalece os laços entre
 
 # Metodologia de Implementação:
 TO DO - colocar os elementos relacionados a práticas de engenharia de software.
+
+# Membros do Grupo 3
+
+Rafael Acioli
+Daniel Armbrust
+Adriano Souza Brandão
+Marianne Aguiar 
